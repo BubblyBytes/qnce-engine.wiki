@@ -22,7 +22,6 @@ The **Quantum Narrative Convergence Engine (QNCE)** is a powerful TypeScript lib
 
 ### 🌿 **Advanced Branching System**
 - **Multi-path narratives** with conditional logic and flag-based branching
-- **AI-driven content generation** for dynamic story expansion
 - **Real-time branch insertion/removal** for live content updates
 - **Dynamic branch evaluation** with custom condition evaluators
 
