@@ -1,4 +1,4 @@
-Welcome to My QNCE Engine Wiki
+# QNCE Engine Wiki
 
 <div align="center">
 
@@ -22,6 +22,7 @@ The **Quantum Narrative Convergence Engine (QNCE)** is a powerful TypeScript lib
 
 ### 🌿 **Advanced Branching System**
 - **Multi-path narratives** with conditional logic and flag-based branching
+- **AI-driven content generation** for dynamic story expansion
 - **Real-time branch insertion/removal** for live content updates
 - **Dynamic branch evaluation** with custom condition evaluators
 
@@ -36,6 +37,18 @@ The **Quantum Narrative Convergence Engine (QNCE)** is a powerful TypeScript lib
 - **TypeScript-first** with comprehensive type definitions
 - **Modular architecture** allowing selective feature imports
 - **CLI tools** for project scaffolding and performance monitoring
+
+### 💾 **State Management**
+- **Full state persistence** with compression and validation
+- **Automatic save/restore** with configurable intervals
+- **Checkpoint system** for implementing undo/redo functionality
+- **Cross-session persistence** with localStorage and custom storage adapters
+
+### 🎨 **UI Components**
+- **React integration** with `useQNCE` hook for reactive state management
+- **Pre-built components** - UndoRedoControls, AutosaveIndicator
+- **Keyboard shortcuts** for common actions and accessibility
+- **Customizable theming** and responsive design support
 
 ## 🎯 Core Concepts
 
