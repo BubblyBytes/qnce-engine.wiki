@@ -4,7 +4,7 @@ This guide covers performance optimization techniques for QNCE Engine, including
 
 ## ⚡ Overview
 
-QNCE Engine v1.2.1 introduces enterprise-grade performance infrastructure designed to handle large-scale interactive narratives with minimal latency and memory usage.
+QNCE Engine v1.2.2 introduces enterprise-grade performance infrastructure designed to handle large-scale interactive narratives with minimal latency and memory usage.
 
 ### Performance Targets
 
@@ -593,3 +593,7 @@ engine.integrateWith('grafana', {
 **← Previous:** [Branching Guide](Branching-Guide) | **You are here:** Performance Tuning | **Next:** [CLI Usage →](CLI-Usage)
 
 **All Pages:** [Home](Home) • [Getting Started](Getting-Started) • [Branching Guide](Branching-Guide) • **Performance Tuning** • [CLI Usage](CLI-Usage) • [API Reference](API-Reference) • [Contributing](Contributing) • [Release Notes](Release-Notes)
+
+---
+
+*This documentation is maintained for QNCE Engine v1.2.2 with advanced feature set including Choice Validation, State Persistence, Conditional Choices, Autosave & Undo/Redo, and UI Components.*
