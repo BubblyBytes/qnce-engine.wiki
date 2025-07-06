@@ -2,6 +2,55 @@
 
 Complete version history and migration guides for QNCE Engine.
 
+## � Version 1.2.2 - Security & Professional Standards Update
+
+**Release Date:** July 5, 2025  
+**NPM:** `npm install qnce-engine@1.2.2`
+
+### 🔐 Security Improvements
+
+- **Complete Repository Security Audit** - Comprehensive review and cleanup of all public repository content
+- **Professional Metadata Standards** - Updated NPM package information to maintain professional presentation
+- **Enhanced Privacy Protection** - Improved .gitignore patterns to prevent future sensitive file exposure
+
+### 🧹 Repository Cleanup
+
+- **Documentation Sanitization** - Removed internal development processes and team-specific references
+- **Code Attribution Standards** - Updated all script and code attributions to professional standards
+- **Public Content Quality** - Ensured all public-facing content maintains enterprise-level quality
+
+### 📦 Migration from v1.2.2
+
+No breaking changes or API modifications. This is a metadata and security update:
+
+```bash
+npm update qnce-engine
+```
+
+## �🔧 Version 1.2.1 - Documentation & Compatibility Update
+
+**Released:** July 5, 2025  
+**NPM:** `npm install qnce-engine@1.2.1`
+
+### 🐛 Bug Fixes & Improvements
+
+#### TypeScript Compatibility
+- **Fixed Set spread operator** in condition.ts for better cross-environment compatibility
+- **Enhanced package metadata** with correct homepage and bugs URLs
+
+#### 📚 Complete Documentation Overhaul
+- **React UI Components**: Added comprehensive documentation for `useQNCE` hook, `UndoRedoControls`, and `AutosaveIndicator` components
+- **API Reference**: Enhanced with complete TypeScript interfaces and practical examples
+- **Getting Started**: Updated React integration examples to use current v1.2.0 patterns
+- **Feature Coverage**: Added missing v1.2.0 documentation for State Persistence, React UI, and Undo/Redo systems
+- **Code Quality**: All documentation examples now compile successfully
+
+### 📦 Migration from v1.2.0
+No breaking changes - this is a documentation and compatibility update. Simply update:
+```bash
+npm install qnce-engine@1.2.1
+```
+
 ## 🚀 Version 1.2.0 - Major Public Release
 
 **Released:** July 2, 2025  
@@ -37,6 +86,26 @@ This marks the first public release of the Quantum Narrative Convergence Engine.
 - **TypeScript-first** with comprehensive type definitions and IntelliSense support
 - **Modular architecture** allowing selective feature imports
 - **Extensive examples** from basic quickstart to advanced enterprise scenarios
+
+#### 💾 State Persistence & Autosave
+- **Full state serialization** with compression and validation
+- **Automatic save/restore** with configurable intervals and triggers
+- **Checkpoint system** for implementing undo/redo functionality
+- **Cross-session persistence** with localStorage and custom storage adapters
+- **Save validation** ensuring data integrity and version compatibility
+
+#### 🎨 React UI Components
+- **`useQNCE` Hook** - Reactive state management for React components
+- **`UndoRedoControls`** - Pre-built accessible undo/redo controls with theming
+- **`AutosaveIndicator`** - Visual feedback for autosave status with timestamps
+- **`useKeyboardShortcuts`** - Keyboard shortcut integration for common actions
+- **Framework Integration** - Built-in React, Vue, and vanilla JS adapters
+
+#### 🔄 Undo/Redo System
+- **Multi-level undo/redo** with configurable history depth
+- **Automatic checkpointing** before critical choices and state changes
+- **Memory-efficient snapshots** using differential state compression
+- **UI integration** with keyboard shortcuts and accessibility support
 
 ### 🎯 Core Concepts
 
@@ -213,15 +282,15 @@ const options = {
 
 ### 🚧 Pre-Release Versions
 
-#### v1.1.0-beta (Internal)
-- **Released:** June 2025 (Internal)
+#### v1.1.0-beta
+- **Released:** June 2025
 - Basic branching system implementation
 - Initial performance infrastructure
 - CLI tools prototype
 - TypeScript migration
 
-#### v1.0.0-alpha (Internal)
-- **Released:** May 2025 (Internal)
+#### v1.0.0-alpha
+- **Released:** May 2025
 - Core engine implementation
 - Basic story format
 - Node.js support
@@ -402,7 +471,7 @@ qnce-perf monitor story.json
 #### Minor Issues
 - **Hot-reload performance warning:** In very large stories (2000+ nodes), hot-reload may occasionally exceed the 2ms target. This doesn't affect functionality but may trigger performance warnings.
   - **Workaround:** Increase performance warning threshold in development
-  - **Fix planned:** v1.2.1
+  - **Fix planned:** v1.2.2
 
 #### Compatibility Notes
 - **Node.js 14:** While not officially supported, basic functionality works on Node.js 14. Node.js 16+ recommended for full feature support.
@@ -462,6 +531,18 @@ Special thanks to all contributors, beta testers, and the community for making Q
 
 [Get Started →](Getting-Started) | [View Examples →](https://github.com/ByteSower/qnce-engine/tree/main/examples) | [Join Community →](https://github.com/ByteSower/qnce-engine/discussions)
 
-*Built with ❤️ by ByteSower*
+*Built with ❤️ by the QNCE development team*
 
 </div>
+
+---
+
+## 📍 Wiki Navigation
+
+**← Previous:** [Contributing](Contributing) | **You are here:** Release Notes
+
+**All Pages:** [Home](Home) • [Getting Started](Getting-Started) • [Branching Guide](Branching-Guide) • [Performance Tuning](Performance-Tuning) • [CLI Usage](CLI-Usage) • [API Reference](API-Reference) • [Contributing](Contributing) • **Release Notes**
+
+---
+
+*This documentation is maintained for QNCE Engine v1.2.2 with complete advanced feature set including Choice Validation, State Persistence, Conditional Choices, Autosave & Undo/Redo, and UI Components.*
