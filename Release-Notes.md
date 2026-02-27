@@ -1,3 +1,7 @@
+# ⚠️ QNCE Engine is Under Major Reconstruction
+
+**Notice (Feb 2026):** The QNCE Engine is currently undergoing major reconstruction. Many features, including narrative rules and story flow, may not behave as expected. The engine is transitioning toward broader quantum modeling principles and improved performance. If you require stability, consider waiting for a future release. See GitHub and npm for updates.
+
 # Release Notes
 ## 🚀 Version 1.3.0 - Story Import & Persistence (4.0)
 
